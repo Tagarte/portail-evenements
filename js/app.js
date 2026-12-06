@@ -53,6 +53,15 @@ const events = [
         icon: "💡",
         color: "#fce8ff",
         description: "Explore innovation and business transformation."
+    },
+        {
+        title: "Cloud Computing & AI Conference 2026",
+        category: "Technology",
+        date: "2026-12-30",
+        location: "Agadir, Morocco",
+        icon: "☁️",
+        color: "#e3f0ff",
+        description: "Discover cloud computing, artificial intelligence and modern software development technologies."
     }
 ];
 
