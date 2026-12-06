@@ -1,24 +1,102 @@
+
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Portail des événements</title>
-  <style>
-    body { font-family: Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 16px; color: #222; }
-    h1 { color: #0b5cab; }
-    .event { border: 1px solid #ddd; border-radius: 8px; padding: 12px 16px; margin-bottom: 12px; }
-    .event h2 { margin: 0 0 4px; font-size: 1.1rem; }
-    .date { color: #666; font-size: .9rem; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover and explore upcoming events near you.">
+    <title>Evently — Discover Events</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>Événements du Master Cloud</h1>
-  <div class="event"><h2>Atelier Docker</h2><div class="date">12 janvier, Salle A1</div></div>
-  <div class="event"><h2>Conférence DevOps</h2><div class="date">20 janvier, Amphi 2</div></div>
-  <div class="event"><h2>Hackathon Cloud</h2><div class="date">3 février, Labo 4</div></div>
-  <div class="event"><h2>Soutenance des projets</h2><div class="date">15 février, Amphi 1</div></div>
-  <div class="event"><h2>Soutenance des projets cloud</h2><div class="date">7 décembre, Amphi 2</div></div>
-  <footer><small>Version 1.0</small></footer>
+
+    <div class="feature-banner">
+    🚀 New Feature: Evently is now improving its events experience!
+    </div>
+    <header class="navbar">
+        <a href="#" class="logo">Evently<span>.</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#events">Explore Events</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <a href="#events" class="nav-button">Discover Events</a>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="eyebrow">YOUR NEXT EXPERIENCE STARTS HERE</span>
+                <h1>Discover events.<br>Make <span>memories.</span></h1>
+                <p>
+                    Find exciting events, connect with people,
+                    and discover experiences worth remembering.
+                </p>
+                <a href="#events" class="primary-button">Explore Events →</a>
+            </div>
+
+            <div class="hero-decoration">
+                <div class="floating-card">
+                    <span>✦</span>
+                    <div>
+                        <strong>Discover something new</strong>
+                        <small>Experiences are waiting for you</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="events-section" id="events">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">WHAT'S HAPPENING</span>
+                    <h2>Upcoming Events</h2>
+                    <p>Find your next unforgettable experience.</p>
+                </div>
+            </div>
+
+            <div class="filters">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search events..."
+                    aria-label="Search events"
+                >
+
+                <select id="categoryFilter" aria-label="Filter by category">
+                    <option value="all">All Categories</option>
+                    <option value="Technology">Technology</option>
+                    <option value="Music">Music</option>
+                    <option value="Business">Business</option>
+                    <option value="Art">Art</option>
+                </select>
+            </div>
+
+            <div id="eventsContainer" class="events-grid">
+                <!-- Events are generated using JavaScript -->
+            </div>
+
+            <p id="noEvents" class="empty-message" hidden>
+                No events found. Try another search.
+            </p>
+        </section>
+
+        <section class="about-section" id="about">
+            <h2>Every event tells a story.</h2>
+            <p>
+                Evently helps you discover experiences,
+                meet new people, and make every moment count.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#" class="logo">Evently<span>.</span></a>
+        <p>© 2026 Evently. All rights reserved.</p>
+    </footer>
+
+    <script src="js/app.js"></script>
 </body>
 </html>
